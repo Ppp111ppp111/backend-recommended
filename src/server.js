@@ -73,10 +73,10 @@ function fallbackToRandom(res) {
 // Global Error Handler (Must be last)
 app.use(errorHandler);
 
-const PORT = process.env.PORT || 3001;
+// const PORT = process.env.PORT || 3001;
 
-if (require.main === module) {
-    app.listen(PORT, () => console.log(`Recommendation Server running on port ${PORT}`));
-}
+// if (require.main === module) {
+//     app.listen(PORT, () => console.log(`Recommendation Server running on port ${PORT}`));
+// }
 
 module.exports = app;
